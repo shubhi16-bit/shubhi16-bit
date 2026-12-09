@@ -1,0 +1,26 @@
+<svg width="800" height="220" viewBox="0 0 800 220" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="220" rx="16" fill="#1b1730"/>
+
+  <!-- faint circuit trace -->
+  <path d="M0 160 H200 L230 130 H520 L550 160 H800"
+        fill="none" stroke="#b8a1ff" stroke-width="3" opacity="0.3"/>
+
+  <!-- glowing signal moving along the trace -->
+  <path d="M0 160 H200 L230 130 H520 L550 160 H800"
+        fill="none" stroke="#7ef0c9" stroke-width="3"
+        stroke-dasharray="20 300">
+    <animate attributeName="stroke-dashoffset" from="320" to="0"
+             dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- blinking LEDs -->
+  <circle cx="230" cy="130" r="6" fill="#ff8fc7">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="520" cy="130" r="6" fill="#7ef0c9">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="40" y="85" font-family="Georgia, serif" font-size="52" fill="#f5edff">Shubhi</text>
+  <text x="42" y="115" font-family="Arial, sans-serif" font-size="18" fill="#b8a1ff">CS student · full-stack in the making · embedded-curious</text>
+</svg>
