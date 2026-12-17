@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="./assets/hero-os.svg" alt="SHUBHI_OS v16-BIT Terminal" width="100%" />
+  <img src="./assets/hero-os.svg?v=3" alt="SHUBHI_OS v16-BIT Terminal" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/sysinfo-fetch.svg" alt="Shubhi System Telemetry" width="100%" />
+  <img src="./assets/sysinfo-fetch.svg?v=3" alt="Shubhi System Telemetry" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/projects-console.svg" alt="Featured Deployments" width="100%" />
+  <img src="./assets/projects-console.svg?v=3" alt="Featured Deployments" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/tech-matrix.svg" alt="Tech Arsenal Matrix" width="100%" />
+  <img src="./assets/tech-matrix.svg?v=3" alt="Tech Arsenal Matrix" width="100%" />
 </p>
 
 <details align="center">
@@ -43,5 +43,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/footer-wave.svg" alt="EOF SHUBHI16-BIT" width="100%" />
+  <img src="./assets/footer-wave.svg?v=3" alt="EOF SHUBHI16-BIT" width="100%" />
 </p>

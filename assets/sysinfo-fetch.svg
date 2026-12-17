@@ -1,117 +1,117 @@
 <svg width="900" height="255" viewBox="0 0 900 255" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090b10"/>
-      <stop offset="100%" stop-color="#0f141e"/>
+      <stop offset="0%" stop-color="#0d0f14"/>
+      <stop offset="100%" stop-color="#141821"/>
     </linearGradient>
     <style>
       .m { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
-      @keyframes blink2 { 0%, 49% { opacity: 0.95; } 50%, 100% { opacity: 0.3; } }
-      .float { animation: floatY 4s ease-in-out infinite; }
-      .dot { animation: blink2 1.8s infinite; }
+      @keyframes blink2 { 0%, 49% { opacity: 0.85; } 50%, 100% { opacity: 0.3; } }
+      .float { animation: floatY 4.4s ease-in-out infinite; }
+      .dot { animation: blink2 2s infinite; }
     </style>
   </defs>
 
-  <rect x="2" y="2" width="896" height="251" rx="14" fill="url(#bg2)" stroke="#232d3f" stroke-width="1.4"/>
+  <rect x="2" y="2" width="896" height="251" rx="14" fill="url(#bg2)" stroke="#282e3b" stroke-width="1.3"/>
 
   <!-- Header Strip -->
-  <rect x="2" y="2" width="896" height="32" rx="14" fill="#0d111a"/>
-  <rect x="2" y="20" width="896" height="14" fill="#0d111a"/>
-  <line x1="2" y1="34" x2="898" y2="34" stroke="#1e293b" stroke-width="1"/>
-  <text x="20" y="22" class="m" font-size="12" fill="#5eead4">shubhi@16-bit:~$</text>
-  <text x="148" y="22" class="m" font-size="12" fill="#cbd5e1">neofetch --profile shubhi</text>
-  <text x="878" y="22" text-anchor="end" class="m" font-size="11" fill="#64748b">[TTY-01]</text>
+  <rect x="2" y="2" width="896" height="32" rx="14" fill="#12151d"/>
+  <rect x="2" y="20" width="896" height="14" fill="#12151d"/>
+  <line x1="2" y1="34" x2="898" y2="34" stroke="#232834" stroke-width="1"/>
+  <text x="20" y="22" class="m" font-size="12" fill="#7c9e99">shubhi@16-bit:~$</text>
+  <text x="148" y="22" class="m" font-size="12" fill="#b8c0cc">neofetch --profile shubhi</text>
+  <text x="878" y="22" text-anchor="end" class="m" font-size="11" fill="#6b7280">[TTY-01]</text>
 
-  <!-- Left Panel: Floating Minimalist Cyber Cube -->
+  <!-- Left Panel: Floating Matte Wireframe Cube -->
   <g class="float">
-    <polygon points="120,62 182,98 182,170 120,206 58,170 58,98" fill="#0b0f18" stroke="#334155" stroke-width="1.8"/>
-    <polygon points="120,82 164,107 164,159 120,184 76,159 76,107" fill="none" stroke="#5eead4" stroke-opacity="0.55" stroke-width="1.3" stroke-dasharray="6 4">
-      <animate attributeName="stroke-dashoffset" from="0" to="40" dur="3.8s" repeatCount="indefinite"/>
+    <polygon points="120,62 182,98 182,170 120,206 58,170 58,98" fill="#10131b" stroke="#323947" stroke-width="1.6"/>
+    <polygon points="120,82 164,107 164,159 120,184 76,159 76,107" fill="none" stroke="#7c9e99" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="6 4">
+      <animate attributeName="stroke-dashoffset" from="0" to="40" dur="4.2s" repeatCount="indefinite"/>
     </polygon>
-    <line x1="120" y1="82" x2="120" y2="134" stroke="#475569" stroke-width="1.2"/>
-    <line x1="120" y1="134" x2="164" y2="159" stroke="#475569" stroke-width="1.2"/>
-    <line x1="120" y1="134" x2="76" y2="159" stroke="#475569" stroke-width="1.2"/>
-    <circle cx="120" cy="134" r="5.5" fill="#5eead4" opacity="0.85">
-      <animate attributeName="r" values="4.5;6.5;4.5" dur="2.6s" repeatCount="indefinite"/>
+    <line x1="120" y1="82" x2="120" y2="134" stroke="#3f4758" stroke-width="1.1"/>
+    <line x1="120" y1="134" x2="164" y2="159" stroke="#3f4758" stroke-width="1.1"/>
+    <line x1="120" y1="134" x2="76" y2="159" stroke="#3f4758" stroke-width="1.1"/>
+    <circle cx="120" cy="134" r="5" fill="#7c9e99" opacity="0.8">
+      <animate attributeName="r" values="4;6;4" dur="2.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="120" y="228" text-anchor="middle" class="m" font-size="10.5" fill="#64748b" letter-spacing="2">SHUBHI // 16-BIT</text>
+    <text x="120" y="228" text-anchor="middle" class="m" font-size="10.5" fill="#6b7280" letter-spacing="2">SHUBHI // 16-BIT</text>
   </g>
 
   <!-- Vertical Divider -->
-  <line x1="230" y1="54" x2="230" y2="234" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="230" y1="54" x2="230" y2="234" stroke="#232834" stroke-width="1.2" stroke-dasharray="4 4"/>
 
   <!-- Right Panel: Neofetch Readout -->
   <g class="m" font-size="13.5">
-    <text x="256" y="68" fill="#e2e8f0" font-weight="700">shubhi<tspan fill="#64748b">@</tspan><tspan fill="#5eead4">manipal-node</tspan></text>
-    <text x="256" y="84" fill="#273244">────────────────────────────────────────────────────────</text>
+    <text x="256" y="68" fill="#dde1e9" font-weight="700">shubhi<tspan fill="#6b7280">@</tspan><tspan fill="#87a6a1">manipal-node</tspan></text>
+    <text x="256" y="84" fill="#2a303e">────────────────────────────────────────────────────────</text>
 
-    <text x="256" y="108" fill="#94a3b8" font-weight="700">IDENTITY</text>
-    <text x="366" y="108" fill="#475569">::</text>
-    <text x="392" y="108" fill="#f1f5f9">Shubhi (shubhi16-bit)</text>
+    <text x="256" y="108" fill="#8b94a5" font-weight="700">IDENTITY</text>
+    <text x="366" y="108" fill="#4b5563">::</text>
+    <text x="392" y="108" fill="#dde1e9">Shubhi (shubhi16-bit)</text>
 
-    <text x="256" y="132" fill="#94a3b8" font-weight="700">ACADEMIA</text>
-    <text x="366" y="132" fill="#475569">::</text>
-    <text x="392" y="132" fill="#cbd5e1">B.Tech CSE · 2nd Year · Manipal University Jaipur</text>
+    <text x="256" y="132" fill="#8b94a5" font-weight="700">ACADEMIA</text>
+    <text x="366" y="132" fill="#4b5563">::</text>
+    <text x="392" y="132" fill="#b8c0cc">B.Tech CSE · 2nd Year · Manipal University Jaipur</text>
 
-    <text x="256" y="156" fill="#94a3b8" font-weight="700">COMMUNITY</text>
-    <text x="366" y="156" fill="#475569">::</text>
-    <text x="392" y="156" fill="#cbd5e1">ACM SIGBED</text>
+    <text x="256" y="156" fill="#8b94a5" font-weight="700">COMMUNITY</text>
+    <text x="366" y="156" fill="#4b5563">::</text>
+    <text x="392" y="156" fill="#b8c0cc">ACM SIGBED</text>
 
-    <text x="256" y="180" fill="#94a3b8" font-weight="700">UPGRADING</text>
-    <text x="366" y="180" fill="#475569">::</text>
-    <text x="392" y="180" fill="#cbd5e1">Data Structures · DBMS · OOP · Full-Stack Web</text>
+    <text x="256" y="180" fill="#8b94a5" font-weight="700">UPGRADING</text>
+    <text x="366" y="180" fill="#4b5563">::</text>
+    <text x="392" y="180" fill="#b8c0cc">Data Structures · DBMS · OOP · Full-Stack Web</text>
 
-    <text x="256" y="204" fill="#94a3b8" font-weight="700">STATUS</text>
-    <text x="366" y="204" fill="#475569">::</text>
-    <circle cx="399" cy="199" r="4" fill="#5eead4" class="dot"/>
-    <text x="412" y="204" fill="#5eead4" font-weight="600">BUILDING &amp; SHIPPING</text>
+    <text x="256" y="204" fill="#8b94a5" font-weight="700">STATUS</text>
+    <text x="366" y="204" fill="#4b5563">::</text>
+    <circle cx="399" cy="199" r="3.8" fill="#7c9e99" class="dot"/>
+    <text x="412" y="204" fill="#87a6a1" font-weight="600">BUILDING &amp; SHIPPING</text>
   </g>
 
-  <!-- Refined Monochrome + Muted Accent Swatches -->
+  <!-- Dull Earthy / Graphite Palette Swatches -->
   <g transform="translate(256, 222)">
-    <rect x="0" y="0" width="24" height="8" rx="2" fill="#1e293b"/>
-    <rect x="30" y="0" width="24" height="8" rx="2" fill="#334155"/>
-    <rect x="60" y="0" width="24" height="8" rx="2" fill="#475569"/>
-    <rect x="90" y="0" width="24" height="8" rx="2" fill="#64748b"/>
-    <rect x="120" y="0" width="24" height="8" rx="2" fill="#5eead4" opacity="0.8"/>
-    <rect x="150" y="0" width="24" height="8" rx="2" fill="#a78bfa" opacity="0.75"/>
+    <rect x="0" y="0" width="24" height="8" rx="2" fill="#232834"/>
+    <rect x="30" y="0" width="24" height="8" rx="2" fill="#353c4c"/>
+    <rect x="60" y="0" width="24" height="8" rx="2" fill="#4c5568"/>
+    <rect x="90" y="0" width="24" height="8" rx="2" fill="#6b7280"/>
+    <rect x="120" y="0" width="24" height="8" rx="2" fill="#7c9e99"/>
+    <rect x="150" y="0" width="24" height="8" rx="2" fill="#9289a8"/>
   </g>
 
-  <!-- Subtle Telemetry Equalizer Bars -->
+  <!-- Muted Telemetry Equalizer -->
   <g transform="translate(758, 210)">
-    <rect x="0" y="14" width="5" height="10" rx="2" fill="#475569">
-      <animate attributeName="height" values="8;22;10;18;8" dur="1.6s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="16;2;14;6;16" dur="1.6s" repeatCount="indefinite"/>
+    <rect x="0" y="14" width="5" height="10" rx="2" fill="#3f4758">
+      <animate attributeName="height" values="8;20;10;16;8" dur="1.7s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="16;4;14;8;16" dur="1.7s" repeatCount="indefinite"/>
     </rect>
-    <rect x="10" y="8" width="5" height="16" rx="2" fill="#64748b">
-      <animate attributeName="height" values="16;6;22;12;16" dur="1.4s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="8;18;2;12;8" dur="1.4s" repeatCount="indefinite"/>
+    <rect x="10" y="8" width="5" height="16" rx="2" fill="#525c70">
+      <animate attributeName="height" values="16;6;20;12;16" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="8;18;4;12;8" dur="1.5s" repeatCount="indefinite"/>
     </rect>
-    <rect x="20" y="10" width="5" height="14" rx="2" fill="#5eead4" opacity="0.75">
-      <animate attributeName="height" values="12;22;6;18;12" dur="1.8s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="12;2;18;6;12" dur="1.8s" repeatCount="indefinite"/>
+    <rect x="20" y="10" width="5" height="14" rx="2" fill="#7c9e99" opacity="0.8">
+      <animate attributeName="height" values="12;20;6;16;12" dur="1.9s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="12;4;18;8;12" dur="1.9s" repeatCount="indefinite"/>
     </rect>
-    <rect x="30" y="6" width="5" height="18" rx="2" fill="#64748b">
-      <animate attributeName="height" values="20;10;16;6;20" dur="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="4;14;8;18;4" dur="1.5s" repeatCount="indefinite"/>
+    <rect x="30" y="6" width="5" height="18" rx="2" fill="#525c70">
+      <animate attributeName="height" values="18;10;15;6;18" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="6;14;9;18;6" dur="1.6s" repeatCount="indefinite"/>
     </rect>
-    <rect x="40" y="12" width="5" height="12" rx="2" fill="#a78bfa" opacity="0.7">
-      <animate attributeName="height" values="10;18;8;22;10" dur="1.7s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="14;6;16;2;14" dur="1.7s" repeatCount="indefinite"/>
+    <rect x="40" y="12" width="5" height="12" rx="2" fill="#9289a8" opacity="0.75">
+      <animate attributeName="height" values="10;18;8;20;10" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="14;6;16;4;14" dur="1.8s" repeatCount="indefinite"/>
     </rect>
-    <rect x="50" y="8" width="5" height="16" rx="2" fill="#475569">
-      <animate attributeName="height" values="16;8;20;10;16" dur="1.3s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="8;16;4;14;8" dur="1.3s" repeatCount="indefinite"/>
+    <rect x="50" y="8" width="5" height="16" rx="2" fill="#3f4758">
+      <animate attributeName="height" values="16;8;18;10;16" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="8;16;6;14;8" dur="1.4s" repeatCount="indefinite"/>
     </rect>
-    <rect x="60" y="14" width="5" height="10" rx="2" fill="#5eead4" opacity="0.65">
-      <animate attributeName="height" values="8;20;12;16;8" dur="1.9s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="16;4;12;8;16" dur="1.9s" repeatCount="indefinite"/>
+    <rect x="60" y="14" width="5" height="10" rx="2" fill="#7c9e99" opacity="0.65">
+      <animate attributeName="height" values="8;18;12;15;8" dur="2.0s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="16;6;12;9;16" dur="2.0s" repeatCount="indefinite"/>
     </rect>
-    <rect x="70" y="8" width="5" height="16" rx="2" fill="#64748b">
-      <animate attributeName="height" values="18;6;14;22;18" dur="1.55s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="6;18;10;2;6" dur="1.55s" repeatCount="indefinite"/>
+    <rect x="70" y="8" width="5" height="16" rx="2" fill="#525c70">
+      <animate attributeName="height" values="16;6;14;20;16" dur="1.65s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="8;18;10;4;8" dur="1.65s" repeatCount="indefinite"/>
     </rect>
-    <text x="38" y="34" text-anchor="middle" class="m" font-size="9" fill="#475569">TELEMETRY</text>
+    <text x="38" y="34" text-anchor="middle" class="m" font-size="9" fill="#4b5563">TELEMETRY</text>
   </g>
 </svg>

@@ -1,188 +1,170 @@
 <svg width="900" height="310" viewBox="0 0 900 310" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090b10"/>
-      <stop offset="60%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#111622"/>
-    </linearGradient>
-
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#273244"/>
-      <stop offset="50%" stop-color="#4b5e78"/>
-      <stop offset="100%" stop-color="#273244"/>
+      <stop offset="0%" stop-color="#0d0f14"/>
+      <stop offset="60%" stop-color="#11141b"/>
+      <stop offset="100%" stop-color="#151922"/>
     </linearGradient>
 
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="65%" stop-color="#cbd5e1"/>
-      <stop offset="100%" stop-color="#7dd3c8"/>
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="65%" stop-color="#b8c0cc"/>
+      <stop offset="100%" stop-color="#87a6a1"/>
     </linearGradient>
 
     <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.75"/>
-      <stop offset="60%" stop-color="#94a3b8" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#1e293b" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#7c9e99" stop-opacity="0.7"/>
+      <stop offset="60%" stop-color="#6b7280" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1f2430" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#9ca3af" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#9ca3af" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#9ca3af" stop-opacity="0"/>
     </linearGradient>
 
     <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5eead4" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#64748b" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#7c9e99" stop-opacity="0.1"/>
+      <stop offset="60%" stop-color="#6b7280" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0d0f14" stop-opacity="0"/>
     </radialGradient>
-
-    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="2" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
 
     <clipPath id="winClip">
       <rect x="2" y="2" width="896" height="306" rx="14"/>
     </clipPath>
 
     <pattern id="gridPat" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.55" opacity="0.35"/>
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#232834" stroke-width="0.55" opacity="0.4"/>
     </pattern>
 
     <style>
       .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.95; } }
+      @keyframes blink { 0%, 49% { opacity: 0.85; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.85; } }
       @keyframes glitchA {
-        0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
-        90% { transform: translate(-2px, 0); opacity: 0.45; }
-        92% { transform: translate(2px, 0); opacity: 0.3; }
-        94% { transform: translate(0, 0); opacity: 0; }
+        0%, 89%, 100% { transform: translate(0, 0); opacity: 0; }
+        91% { transform: translate(-2px, 0); opacity: 0.3; }
+        93% { transform: translate(2px, 0); opacity: 0.2; }
+        95% { transform: translate(0, 0); opacity: 0; }
       }
       @keyframes glitchB {
-        0%, 86%, 100% { transform: translate(0, 0); opacity: 0; }
-        88% { transform: translate(2px, 1px); opacity: 0.35; }
-        91% { transform: translate(-2px, -1px); opacity: 0.25; }
-        93% { transform: translate(0, 0); opacity: 0; }
+        0%, 87%, 100% { transform: translate(0, 0); opacity: 0; }
+        89% { transform: translate(2px, 1px); opacity: 0.25; }
+        92% { transform: translate(-2px, -1px); opacity: 0.18; }
+        94% { transform: translate(0, 0); opacity: 0; }
       }
       @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
       @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-      .cursor { animation: blink 0.95s infinite; }
-      .pulse { animation: pulse 2.6s ease-in-out infinite; }
-      .glitch-a { animation: glitchA 5.5s infinite; }
-      .glitch-b { animation: glitchB 5.5s infinite; }
-      .spin-cw { transform-origin: 735px 175px; animation: spinCW 22s linear infinite; }
-      .spin-ccw { transform-origin: 735px 175px; animation: spinCCW 15s linear infinite; }
-      .spin-fast { transform-origin: 735px 175px; animation: spinCW 8s linear infinite; }
+      .cursor { animation: blink 1s infinite; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite; }
+      .glitch-a { animation: glitchA 6s infinite; }
+      .glitch-b { animation: glitchB 6s infinite; }
+      .spin-cw { transform-origin: 735px 175px; animation: spinCW 24s linear infinite; }
+      .spin-ccw { transform-origin: 735px 175px; animation: spinCCW 16s linear infinite; }
+      .spin-fast { transform-origin: 735px 175px; animation: spinCW 9s linear infinite; }
     </style>
   </defs>
 
   <!-- Main Window Frame -->
-  <rect x="2" y="2" width="896" height="306" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.4"/>
+  <rect x="2" y="2" width="896" height="306" rx="14" fill="url(#bgGrad)" stroke="#282e3b" stroke-width="1.3"/>
 
   <g clip-path="url(#winClip)">
-    <!-- Subtle Blueprint Grid -->
+    <!-- Subtle Grid -->
     <rect x="2" y="38" width="896" height="270" fill="url(#gridPat)"/>
 
-    <!-- Subtle Vertical Matrix Rain -->
-    <g class="mono" font-size="10" opacity="0.1" writing-mode="tb">
-      <text x="598" y="40" fill="#94a3b8">0110100101101101
-        <animate attributeName="y" from="-120" to="330" dur="7.5s" repeatCount="indefinite"/>
+    <!-- Subtle Vertical Binary Rain -->
+    <g class="mono" font-size="10" opacity="0.09" writing-mode="tb">
+      <text x="598" y="40" fill="#8b94a5">0110100101101101
+        <animate attributeName="y" from="-120" to="330" dur="8s" repeatCount="indefinite"/>
       </text>
-      <text x="635" y="40" fill="#5eead4">1011001010011010
-        <animate attributeName="y" from="-180" to="330" dur="9.2s" repeatCount="indefinite"/>
+      <text x="635" y="40" fill="#7c9e99">1011001010011010
+        <animate attributeName="y" from="-180" to="330" dur="9.8s" repeatCount="indefinite"/>
       </text>
-      <text x="842" y="40" fill="#94a3b8">0101110100101101
-        <animate attributeName="y" from="-150" to="330" dur="8.4s" repeatCount="indefinite"/>
+      <text x="842" y="40" fill="#8b94a5">0101110100101101
+        <animate attributeName="y" from="-150" to="330" dur="8.8s" repeatCount="indefinite"/>
       </text>
-      <text x="872" y="40" fill="#64748b">1100101101010011
-        <animate attributeName="y" from="-90" to="330" dur="6.8s" repeatCount="indefinite"/>
+      <text x="872" y="40" fill="#6b7280">1100101101010011
+        <animate attributeName="y" from="-90" to="330" dur="7.2s" repeatCount="indefinite"/>
       </text>
     </g>
 
     <!-- Terminal Top Bar -->
-    <rect x="2" y="2" width="896" height="36" fill="#0d111a"/>
-    <line x1="2" y1="38" x2="898" y2="38" stroke="#1e293b" stroke-width="1"/>
+    <rect x="2" y="2" width="896" height="36" fill="#12151d"/>
+    <line x1="2" y1="38" x2="898" y2="38" stroke="#232834" stroke-width="1"/>
 
-    <!-- Minimalist Window Dots -->
-    <circle cx="24" cy="20" r="5" fill="#334155"/>
-    <circle cx="43" cy="20" r="5" fill="#475569"/>
-    <circle cx="62" cy="20" r="5" fill="#5eead4" opacity="0.75"/>
+    <!-- Muted Monochrome Window Dots -->
+    <circle cx="24" cy="20" r="4.8" fill="#323846"/>
+    <circle cx="42" cy="20" r="4.8" fill="#444c5e"/>
+    <circle cx="60" cy="20" r="4.8" fill="#6b8a85"/>
 
-    <!-- Top Bar Title & Live Telemetry -->
-    <text x="88" y="24" class="mono" font-size="12" fill="#64748b">root@shubhi16-bit:~# <tspan fill="#cbd5e1">./boot_os.sh</tspan></text>
-    <circle cx="775" cy="20" r="3.5" fill="#5eead4" class="pulse"/>
-    <text x="786" y="24" class="mono" font-size="11" fill="#94a3b8">SYS::ONLINE</text>
+    <!-- Top Bar Title & Status -->
+    <text x="86" y="24" class="mono" font-size="12" fill="#6b7280">root@shubhi16-bit:~# <tspan fill="#b8c0cc">./boot_os.sh</tspan></text>
+    <circle cx="775" cy="20" r="3.5" fill="#7c9e99" class="pulse"/>
+    <text x="786" y="24" class="mono" font-size="11" fill="#8b94a5">SYS::ONLINE</text>
 
-    <!-- Left Section: Clean Glitch Header -->
-    <text x="34" y="72" class="mono" font-size="11.5" fill="#64748b" letter-spacing="3">// KERNEL_16-BIT :: ACCESS GRANTED</text>
+    <!-- Left Section: Muted Editorial Glitch Header -->
+    <text x="34" y="72" class="mono" font-size="11.5" fill="#6b7280" letter-spacing="3">// KERNEL_16-BIT :: ACCESS GRANTED</text>
 
-    <!-- Subtle Glitch Layers for SHUBHI -->
-    <text x="34" y="132" class="mono glitch-a" font-size="56" font-weight="900" fill="#5eead4" letter-spacing="4">SHUBHI</text>
-    <text x="34" y="132" class="mono glitch-b" font-size="56" font-weight="900" fill="#a78bfa" letter-spacing="4">SHUBHI</text>
-    <text x="34" y="132" class="mono" font-size="56" font-weight="900" fill="url(#titleGrad)" letter-spacing="4">SHUBHI</text>
+    <text x="34" y="132" class="mono glitch-a" font-size="56" font-weight="800" fill="#7c9e99" letter-spacing="4">SHUBHI</text>
+    <text x="34" y="132" class="mono glitch-b" font-size="56" font-weight="800" fill="#9289a8" letter-spacing="4">SHUBHI</text>
+    <text x="34" y="132" class="mono" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="4">SHUBHI</text>
 
-    <!-- Refined Underline Pulse -->
+    <!-- Muted Underline -->
     <rect x="34" y="144" width="270" height="2" rx="1" fill="url(#accentLine)"/>
-    <rect x="34" y="144" width="44" height="2" rx="1" fill="#5eead4" opacity="0.85">
-      <animate attributeName="x" values="34;260;34" dur="4s" repeatCount="indefinite"/>
+    <rect x="34" y="144" width="42" height="2" rx="1" fill="#87a6a1" opacity="0.75">
+      <animate attributeName="x" values="34;262;34" dur="4.6s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Live Terminal Boot Lines -->
+    <!-- Terminal Boot Lines -->
     <g class="mono" font-size="13.5">
-      <text x="34" y="180" fill="#5eead4">&gt; whoami</text>
-      <text x="115" y="180" fill="#f1f5f9">CS Student · Full-Stack Builder · ACM SIGBED</text>
+      <text x="34" y="180" fill="#7c9e99">&gt; whoami</text>
+      <text x="115" y="180" fill="#dde1e9">CS Student · Full-Stack Builder · ACM SIGBED</text>
 
-      <text x="34" y="206" fill="#94a3b8">[OK]</text>
-      <text x="78" y="206" fill="#cbd5e1">Compiling ideas into interactive web apps &amp; smart systems</text>
+      <text x="34" y="206" fill="#8b94a5">[OK]</text>
+      <text x="78" y="206" fill="#aeb6c4">Compiling ideas into interactive web apps &amp; smart systems</text>
 
-      <text x="34" y="232" fill="#94a3b8">[STACK]</text>
-      <text x="98" y="232" fill="#cbd5e1">Python · JS/TS · React · Java · OpenCV · MySQL</text>
+      <text x="34" y="232" fill="#8b94a5">[STACK]</text>
+      <text x="98" y="232" fill="#aeb6c4">Python · JS/TS · React · Java · OpenCV · MySQL</text>
 
-      <text x="34" y="264" fill="#5eead4">shubhi@16-bit:~$</text>
-      <text x="172" y="264" fill="#e2e8f0">sudo build --clean --no-limits</text>
-      <rect x="424" y="250" width="8.5" height="16" fill="#5eead4" opacity="0.85" class="cursor"/>
+      <text x="34" y="264" fill="#7c9e99">shubhi@16-bit:~$</text>
+      <text x="172" y="264" fill="#cfd5e0">sudo build --clean --no-limits</text>
+      <rect x="424" y="250" width="8.5" height="16" fill="#7c9e99" class="cursor"/>
     </g>
 
-    <!-- Right Section: Sleek Orbital Radar HUD -->
+    <!-- Right Section: Muted Graphite Orbital Radar HUD -->
     <circle cx="735" cy="175" r="105" fill="url(#coreGlow)"/>
 
-    <!-- Outer Dashed Ring -->
     <g class="spin-cw">
-      <circle cx="735" cy="175" r="88" fill="none" stroke="#334155" stroke-width="1.3" stroke-dasharray="14 8 4 8"/>
-      <circle cx="735" cy="87" r="3.5" fill="#5eead4" filter="url(#softGlow)"/>
-      <circle cx="735" cy="263" r="2.5" fill="#94a3b8"/>
+      <circle cx="735" cy="175" r="88" fill="none" stroke="#2f3644" stroke-width="1.3" stroke-dasharray="14 8 4 8"/>
+      <circle cx="735" cy="87" r="3" fill="#7c9e99"/>
+      <circle cx="735" cy="263" r="2.5" fill="#6b7280"/>
     </g>
 
-    <!-- Middle Counter-Rotating Ring -->
     <g class="spin-ccw">
-      <circle cx="735" cy="175" r="66" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="32 18 10 18"/>
-      <circle cx="801" cy="175" r="3" fill="#a78bfa" opacity="0.85"/>
+      <circle cx="735" cy="175" r="66" fill="none" stroke="#3f4758" stroke-width="1.5" stroke-dasharray="32 18 10 18"/>
+      <circle cx="801" cy="175" r="2.8" fill="#9289a8"/>
     </g>
 
-    <!-- Inner Fast Ring + Radar Sweep -->
     <g class="spin-fast">
-      <circle cx="735" cy="175" r="44" fill="none" stroke="#5eead4" stroke-width="1.2" stroke-dasharray="18 14" opacity="0.55"/>
-      <line x1="735" y1="175" x2="735" y2="112" stroke="#5eead4" stroke-width="1.4" opacity="0.55"/>
+      <circle cx="735" cy="175" r="44" fill="none" stroke="#7c9e99" stroke-width="1.1" stroke-dasharray="18 14" opacity="0.5"/>
+      <line x1="735" y1="175" x2="735" y2="114" stroke="#7c9e99" stroke-width="1.2" opacity="0.45"/>
     </g>
 
     <!-- Core Emblem -->
-    <polygon points="735,147 759,161 759,189 735,203 711,189 711,161" fill="#0d111a" stroke="#5eead4" stroke-opacity="0.7" stroke-width="1.5"/>
-    <text x="735" y="180" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#e2e8f0">16-BIT</text>
+    <polygon points="735,147 759,161 759,189 735,203 711,189 711,161" fill="#12151d" stroke="#5a736f" stroke-width="1.4"/>
+    <text x="735" y="180" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#cfd5e0">16-BIT</text>
 
     <!-- HUD Corner Brackets -->
-    <path d="M 622 72 L 622 58 L 636 58" fill="none" stroke="#475569" stroke-width="1.3"/>
-    <path d="M 848 72 L 848 58 L 834 58" fill="none" stroke="#475569" stroke-width="1.3"/>
-    <path d="M 622 276 L 622 290 L 636 290" fill="none" stroke="#475569" stroke-width="1.3"/>
-    <path d="M 848 276 L 848 290 L 834 290" fill="none" stroke="#475569" stroke-width="1.3"/>
-    <text x="735" y="290" text-anchor="middle" class="mono" font-size="10" fill="#64748b" letter-spacing="2">SYSTEM_HUD :: v16.0</text>
+    <path d="M 622 72 L 622 58 L 636 58" fill="none" stroke="#3f4758" stroke-width="1.2"/>
+    <path d="M 848 72 L 848 58 L 834 58" fill="none" stroke="#3f4758" stroke-width="1.2"/>
+    <path d="M 622 276 L 622 290 L 636 290" fill="none" stroke="#3f4758" stroke-width="1.2"/>
+    <path d="M 848 276 L 848 290 L 834 290" fill="none" stroke="#3f4758" stroke-width="1.2"/>
+    <text x="735" y="290" text-anchor="middle" class="mono" font-size="10" fill="#6b7280" letter-spacing="2">SYSTEM_HUD :: v16.0</text>
 
-    <!-- Subtle CRT Scanline Beam -->
+    <!-- Faint CRT Scanline -->
     <rect x="2" y="-40" width="896" height="44" fill="url(#scanGrad)">
-      <animate attributeName="y" from="-44" to="314" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-44" to="314" dur="6s" repeatCount="indefinite"/>
     </rect>
   </g>
 </svg>
