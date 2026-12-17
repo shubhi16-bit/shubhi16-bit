@@ -112,9 +112,9 @@
     <!-- Left Section: Soft Pastel Glitch Header -->
     <text x="34" y="72" class="mono" font-size="11.5" fill="#b4a0e5" letter-spacing="3">// KERNEL_16-BIT :: ACCESS GRANTED</text>
 
-    <text x="34" y="132" class="mono glitch-a" font-size="56" font-weight="800" fill="#7ec4b6" letter-spacing="4">SHUBHI</text>
-    <text x="34" y="132" class="mono glitch-b" font-size="56" font-weight="800" fill="#d692a9" letter-spacing="4">SHUBHI</text>
-    <text x="34" y="132" class="mono" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="4">SHUBHI</text>
+    <text x="34" y="132" class="mono glitch-a" font-size="56" font-weight="800" fill="#7ec4b6" letter-spacing="4">SHUBHI AGRAWAL</text>
+    <text x="34" y="132" class="mono glitch-b" font-size="56" font-weight="800" fill="#d692a9" letter-spacing="4">SHUBHI AGRAWAL</text>
+    <text x="34" y="132" class="mono" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="4">SHUBHI AGRAWAL</text>
 
     <!-- Soft Accent Underline -->
     <rect x="34" y="144" width="270" height="2.4" rx="1.2" fill="url(#accentLine)" opacity="0.8"/>
