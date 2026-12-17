@@ -123,19 +123,19 @@
     </rect>
 
     <!-- Terminal Boot Lines -->
-    <g class="mono" font-size="13.5">
+    <g class="mono" font-size="13">
       <text x="34" y="180" fill="#7ec4b6">&gt; whoami</text>
-      <text x="115" y="180" fill="#eceaf6">Full-Stack &amp; App Developer · Team Head @ ACM SIGBED</text>
+      <text x="112" y="180" fill="#eceaf6">SDE Intern @ Tech Superior Consulting · ACM SIGBED</text>
 
       <text x="34" y="206" fill="#b4a0e5">[BUILD]</text>
-      <text x="98" y="206" fill="#c5c2d6">Web, Desktop &amp; Flutter Apps · Backend &amp; PDF Pipelines</text>
+      <text x="98" y="206" fill="#c5c2d6">Full-Stack, Desktop &amp; Flutter Apps · PDF Pipelines</text>
 
       <text x="34" y="232" fill="#d692a9">[LEARN]</text>
       <text x="98" y="232" fill="#c5c2d6">Currently exploring OpenCV &amp; Computer Vision</text>
 
       <text x="34" y="264" fill="#7ec4b6">shubhi@16-bit:~$</text>
       <text x="172" y="264" fill="#eceaf6">sudo build --clean --no-limits</text>
-      <rect x="424" y="250" width="8.5" height="16" fill="#b4a0e5" class="cursor"/>
+      <rect x="414" y="250" width="8.5" height="16" fill="#b4a0e5" class="cursor"/>
     </g>
 
     <!-- Right Section: Soft Pastel Orbital Radar HUD -->

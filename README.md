@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/hero-os.svg?v=5" alt="SHUBHI_OS v16-BIT Terminal" width="100%" />
+  <img src="./assets/hero-os-v2.svg" alt="SHUBHI_OS v16-BIT Terminal" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/sysinfo-fetch.svg?v=5" alt="Shubhi System Telemetry" width="100%" />
+  <img src="./assets/sysinfo-v2.svg" alt="Shubhi System Telemetry" width="100%" />
 </p>
 
 <p align="center">
