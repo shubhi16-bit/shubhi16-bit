@@ -1,46 +1,47 @@
 <p align="center">
-  <img src="./banner.svg" alt="Shubhi" width="100%"/>
+  <img src="./assets/hero-os.svg" alt="SHUBHI_OS v16-BIT Terminal" width="100%" />
 </p>
 
-<p align="center"><b>CS Student · Full-Stack in the Making · Embedded-Curious</b></p>
-
----
-
-### 📟 Datasheet
-
-| Pin | Value |
-|-----|-------|
-| NAME | Shubhi |
-| PACKAGE | B.Tech CSE, 2nd year, Manipal University Jaipur |
-| COMMUNITY | ACM SIGBED |
-| CORE LANGUAGES | Python, Java, JavaScript, OpenCV, HTML, CSS, React |
-| DATA | MySQL |
-| LEARNING | Data Structures, DBMS, OOP, Full-Stack Web |
-| STATUS | 🟢 Building |
-
----
-
-### 🔌 Components (Projects)
-
-| Project | Details |
-|---------|---------|
-| **ACM Member Portal** | Member portal for the ACM club, built with Vite + React. Stamp-based tier system, glassmorphic dark design, scroll animations. |
-| **SIGBED Chapter Site** | Website for the SIGBED chapter with a technical, motion-heavy design. |
-| **SIH 2026: eRTMAC-NWIS** | Smart India Hackathon entry: AI-powered offset well intelligence, with Supabase, Leaflet.js and an LLM API. |
-
----
-
-### 🧰 Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,python,java,mysql,git,github&theme=light" />
+  <img src="./assets/sysinfo-fetch.svg" alt="Shubhi System Telemetry" width="100%" />
 </p>
 
----
-
-### 📊 GitHub Activity
+<p align="center">
+  <img src="./assets/projects-console.svg" alt="Featured Deployments" width="100%" />
+</p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhi16-bit&show_icons=true&hide_border=false&bg_color=1b1730&title_color=b8a1ff&text_color=f5edff&icon_color=7ef0c9&border_color=b8a1ff" />
-  <img height="170" src="https://streak-stats.demolab.com?user=shubhi16-bit&background=1b1730&ring=7ef0c9&fire=ff8fc7&currStreakLabel=b8a1ff&sideLabels=b8a1ff&currStreakNum=f5edff&sideNums=f5edff&dates=b8a1ff&border=b8a1ff" />
+  <img src="./assets/tech-matrix.svg" alt="Tech Arsenal Matrix" width="100%" />
+</p>
+
+<details align="center">
+  <summary><b>⚡ <code>root@shubhi16-bit:~# ./decrypt_more_builds.sh</code> <i>(click to expand)</i></b></summary>
+  <br />
+
+```text
+[DECRYPTING REPOSITORY ARCHIVE...]
+├── 🧩 Rubik-Cube-Solver        :: Python algorithmic cube solver
+├── 🏦 VaultPay-Banking-System  :: JavaScript banking web application
+├── ✨ TARA                     :: TypeScript project
+├── 🕹️ Tetris                   :: Classic arcade game in TypeScript
+└── 🌐 portfolio                :: Personal web portfolio in TypeScript
+[EOF :: ACCESS COMPLETE]
+```
+
+</details>
+
+<br />
+
+<h3 align="center"><code>&gt;_ ./run_snake.sh --grid=contributions --neon</code></h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhi16-bit/shubhi16-bit/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shubhi16-bit/shubhi16-bit/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/shubhi16-bit/shubhi16-bit/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./assets/footer-wave.svg" alt="EOF SHUBHI16-BIT" width="100%" />
 </p>
