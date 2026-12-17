@@ -1,0 +1,66 @@
+<svg width="900" height="215" viewBox="0 0 900 215" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13121d"/>
+      <stop offset="100%" stop-color="#1d1a2c"/>
+    </linearGradient>
+    <linearGradient id="mbdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#89a7d6" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#b4a0e5" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#7ec4b6" stop-opacity="0.5"/>
+    </linearGradient>
+    <style>
+      .m { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="211" rx="14" fill="url(#mbg)" stroke="url(#mbdr)" stroke-width="1.4"/>
+
+  <!-- Header Strip -->
+  <rect x="2" y="2" width="896" height="34" rx="14" fill="#171624"/>
+  <rect x="2" y="20" width="896" height="16" fill="#171624"/>
+  <line x1="2" y1="36" x2="898" y2="36" stroke="#2c2942" stroke-width="1"/>
+  <text x="20" y="23" class="m" font-size="12" fill="#7ec4b6">shubhi@16-bit:~$</text>
+  <text x="148" y="23" class="m" font-size="12" fill="#d6d3e6">tree ./more_builds/</text>
+  <text x="878" y="23" text-anchor="end" class="m" font-size="11" fill="#89a7d6">[ARCHIVE]</text>
+
+  <!-- Static Directory Tree -->
+  <g class="m" font-size="13">
+    <text x="28" y="66" fill="#85829c">./repositories</text>
+
+    <text x="28" y="94" fill="#635f7d">├──</text>
+    <text x="64" y="94" fill="#7ec4b6" font-weight="700">Rubik-Cube-Solver</text>
+    <text x="295" y="94" fill="#635f7d">::</text>
+    <text x="322" y="94" fill="#c5c2d6">Python algorithmic cube solver</text>
+    <rect x="780" y="80" width="90" height="20" rx="4" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="825" y="94" text-anchor="middle" font-size="10" fill="#a8d8ce">Python</text>
+
+    <text x="28" y="120" fill="#635f7d">├──</text>
+    <text x="64" y="120" fill="#d9b882" font-weight="700">VaultPay-Banking-System</text>
+    <text x="295" y="120" fill="#635f7d">::</text>
+    <text x="322" y="120" fill="#c5c2d6">JavaScript banking web application</text>
+    <rect x="780" y="106" width="90" height="20" rx="4" fill="#d9b882" fill-opacity="0.11" stroke="#d9b882" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="825" y="120" text-anchor="middle" font-size="10" fill="#e8d8be">JavaScript</text>
+
+    <text x="28" y="146" fill="#635f7d">├──</text>
+    <text x="64" y="146" fill="#b4a0e5" font-weight="700">TARA</text>
+    <text x="295" y="146" fill="#635f7d">::</text>
+    <text x="322" y="146" fill="#c5c2d6">TypeScript application</text>
+    <rect x="780" y="132" width="90" height="20" rx="4" fill="#89a7d6" fill-opacity="0.11" stroke="#89a7d6" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="825" y="146" text-anchor="middle" font-size="10" fill="#c8d7ee">TypeScript</text>
+
+    <text x="28" y="172" fill="#635f7d">├──</text>
+    <text x="64" y="172" fill="#d692a9" font-weight="700">Tetris</text>
+    <text x="295" y="172" fill="#635f7d">::</text>
+    <text x="322" y="172" fill="#c5c2d6">Classic arcade game in TypeScript</text>
+    <rect x="780" y="158" width="90" height="20" rx="4" fill="#89a7d6" fill-opacity="0.11" stroke="#89a7d6" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="825" y="172" text-anchor="middle" font-size="10" fill="#c8d7ee">TypeScript</text>
+
+    <text x="28" y="198" fill="#635f7d">└──</text>
+    <text x="64" y="198" fill="#89a7d6" font-weight="700">portfolio</text>
+    <text x="295" y="198" fill="#635f7d">::</text>
+    <text x="322" y="198" fill="#c5c2d6">Personal web portfolio</text>
+    <rect x="780" y="184" width="90" height="20" rx="4" fill="#b4a0e5" fill-opacity="0.11" stroke="#b4a0e5" stroke-opacity="0.45" stroke-width="0.8"/>
+    <text x="825" y="198" text-anchor="middle" font-size="10" fill="#d6d3e6">TypeScript</text>
+  </g>
+</svg>

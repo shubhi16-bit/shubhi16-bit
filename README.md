@@ -14,25 +14,9 @@
   <img src="./assets/tech-matrix.svg?v=4" alt="Tech Arsenal Matrix" width="100%" />
 </p>
 
-<details align="center">
-  <summary><b>⚡ <code>root@shubhi16-bit:~# ./decrypt_more_builds.sh</code> <i>(click to expand)</i></b></summary>
-  <br />
-
-```text
-[DECRYPTING REPOSITORY ARCHIVE...]
-├── 🧩 Rubik-Cube-Solver        :: Python algorithmic cube solver
-├── 🏦 VaultPay-Banking-System  :: JavaScript banking web application
-├── ✨ TARA                     :: TypeScript project
-├── 🕹️ Tetris                   :: Classic arcade game in TypeScript
-└── 🌐 portfolio                :: Personal web portfolio in TypeScript
-[EOF :: ACCESS COMPLETE]
-```
-
-</details>
-
-<br />
-
-<h3 align="center"><code>&gt;_ ./run_snake.sh --grid=contributions</code></h3>
+<p align="center">
+  <img src="./assets/more-builds.svg?v=1" alt="More Builds Archive" width="100%" />
+</p>
 
 <p align="center">
   <picture>
