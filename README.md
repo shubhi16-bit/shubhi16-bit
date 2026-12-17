@@ -12,8 +12,8 @@
 |-----|-------|
 | NAME | Shubhi |
 | PACKAGE | B.Tech CSE, 2nd year, Manipal University Jaipur |
-| COMMUNITY | ACM Club + ACM SIGBED (robotics and embedded systems) |
-| CORE LANGUAGES | HTML, CSS, Python, Java |
+| COMMUNITY | ACM SIGBED |
+| CORE LANGUAGES | Python, Java, JavaScript, OpenCV, HTML, CSS, React |
 | DATA | MySQL |
 | LEARNING | Data Structures, DBMS, OOP, Full-Stack Web |
 | STATUS | 🟢 Building |
@@ -41,6 +41,6 @@
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=false&bg_color=1b1730&title_color=b8a1ff&text_color=f5edff&icon_color=7ef0c9&border_color=b8a1ff" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhi16-bit&show_icons=true&hide_border=false&bg_color=1b1730&title_color=b8a1ff&text_color=f5edff&icon_color=7ef0c9&border_color=b8a1ff" />
   <img height="170" src="https://streak-stats.demolab.com?user=shubhi16-bit&background=1b1730&ring=7ef0c9&fire=ff8fc7&currStreakLabel=b8a1ff&sideLabels=b8a1ff&currStreakNum=f5edff&sideNums=f5edff&dates=b8a1ff&border=b8a1ff" />
 </p>
