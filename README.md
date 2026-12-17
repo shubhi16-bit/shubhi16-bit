@@ -1,21 +1,21 @@
 <p align="center">
-  <img src="./assets/hero-os.svg?v=4" alt="SHUBHI_OS v16-BIT Terminal" width="100%" />
+  <img src="./assets/hero-os.svg?v=5" alt="SHUBHI_OS v16-BIT Terminal" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/sysinfo-fetch.svg?v=4" alt="Shubhi System Telemetry" width="100%" />
+  <img src="./assets/sysinfo-fetch.svg?v=5" alt="Shubhi System Telemetry" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/projects-console.svg?v=4" alt="Featured Deployments" width="100%" />
+  <img src="./assets/projects-console.svg?v=5" alt="Featured Deployments" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/tech-matrix.svg?v=4" alt="Tech Arsenal Matrix" width="100%" />
+  <img src="./assets/tech-matrix.svg?v=5" alt="Tech Arsenal Matrix" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/more-builds.svg?v=1" alt="More Builds Archive" width="100%" />
+  <img src="./assets/more-builds.svg?v=2" alt="More Builds Archive" width="100%" />
 </p>
 
 <p align="center">

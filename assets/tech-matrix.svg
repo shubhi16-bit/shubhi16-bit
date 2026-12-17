@@ -41,94 +41,103 @@
     <animate attributeName="cx" values="876;24;876" dur="6.0s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- Row 1 Left: CORE LANGUAGES -->
+  <!-- Row 1 Left: LANGUAGES -->
   <g transform="translate(24, 52)">
     <rect x="0" y="0" width="416" height="72" rx="10" fill="#181726" stroke="#33304a" stroke-width="1"/>
-    <text x="16" y="23" class="m" font-size="11.5" font-weight="700" fill="#7ec4b6">&gt;_ CORE_LANGUAGES</text>
+    <text x="16" y="23" class="m" font-size="11.5" font-weight="700" fill="#7ec4b6">&gt;_ LANGUAGES</text>
     <text x="400" y="23" text-anchor="end" class="m" font-size="10" fill="#635f7d">0x01</text>
 
-    <g transform="translate(16, 35)" class="m" font-size="11">
-      <rect x="0" y="0" width="60" height="24" rx="5" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="30" y="16" text-anchor="middle" fill="#d6d3e6">Python</text>
+    <g transform="translate(16, 35)" class="m" font-size="10.5">
+      <rect x="0" y="0" width="46" height="24" rx="5" fill="#b4a0e5" fill-opacity="0.11" stroke="#b4a0e5" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="23" y="16" text-anchor="middle" fill="#d6d3e6">Java</text>
 
-      <rect x="68" y="0" width="48" height="24" rx="5" fill="#b4a0e5" fill-opacity="0.11" stroke="#b4a0e5" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="92" y="16" text-anchor="middle" fill="#d6d3e6">Java</text>
+      <rect x="52" y="0" width="56" height="24" rx="5" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="80" y="16" text-anchor="middle" fill="#c2e3dc">Python</text>
 
-      <rect x="124" y="0" width="84" height="24" rx="5" fill="#d9b882" fill-opacity="0.11" stroke="#d9b882" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="166" y="16" text-anchor="middle" fill="#e8d8be">JavaScript</text>
+      <rect x="114" y="0" width="78" height="24" rx="5" fill="#d9b882" fill-opacity="0.11" stroke="#d9b882" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="153" y="16" text-anchor="middle" fill="#e8d8be">JavaScript</text>
 
-      <rect x="216" y="0" width="84" height="24" rx="5" fill="#89a7d6" fill-opacity="0.11" stroke="#89a7d6" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="258" y="16" text-anchor="middle" fill="#c8d7ee">TypeScript</text>
+      <rect x="198" y="0" width="78" height="24" rx="5" fill="#89a7d6" fill-opacity="0.11" stroke="#89a7d6" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="237" y="16" text-anchor="middle" fill="#c8d7ee">TypeScript</text>
 
-      <rect x="308" y="0" width="76" height="24" rx="5" fill="#d692a9" fill-opacity="0.11" stroke="#d692a9" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="346" y="16" text-anchor="middle" fill="#e6c4d0">HTML/CSS</text>
+      <rect x="282" y="0" width="38" height="24" rx="5" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="301" y="16" text-anchor="middle" fill="#c2e3dc">SQL</text>
+
+      <rect x="326" y="0" width="60" height="24" rx="5" fill="#d692a9" fill-opacity="0.11" stroke="#d692a9" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="356" y="16" text-anchor="middle" fill="#e6c4d0">HTML/CSS</text>
     </g>
   </g>
 
-  <!-- Row 1 Right: FRAMEWORKS & CV -->
+  <!-- Row 1 Right: FRAMEWORKS & LIBRARIES -->
   <g transform="translate(460, 52)">
     <rect x="0" y="0" width="416" height="72" rx="10" fill="#181726" stroke="#33304a" stroke-width="1"/>
-    <text x="16" y="23" class="m" font-size="11.5" font-weight="700" fill="#b4a0e5">&gt;_ FRAMEWORKS &amp; VISION</text>
+    <text x="16" y="23" class="m" font-size="11.5" font-weight="700" fill="#b4a0e5">&gt;_ FRAMEWORKS &amp; LIBRARIES</text>
     <text x="400" y="23" text-anchor="end" class="m" font-size="10" fill="#635f7d">0x02</text>
 
-    <g transform="translate(16, 35)" class="m" font-size="11">
-      <rect x="0" y="0" width="66" height="24" rx="5" fill="#89a7d6" fill-opacity="0.11" stroke="#89a7d6" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="33" y="16" text-anchor="middle" fill="#c8d7ee">React</text>
+    <g transform="translate(16, 35)" class="m" font-size="10.5">
+      <rect x="0" y="0" width="60" height="24" rx="5" fill="#89a7d6" fill-opacity="0.11" stroke="#89a7d6" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="30" y="16" text-anchor="middle" fill="#c8d7ee">React.js</text>
 
-      <rect x="74" y="0" width="58" height="24" rx="5" fill="#b4a0e5" fill-opacity="0.11" stroke="#b4a0e5" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="103" y="16" text-anchor="middle" fill="#d6d3e6">Vite</text>
+      <rect x="66" y="0" width="58" height="24" rx="5" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="95" y="16" text-anchor="middle" fill="#c2e3dc">Flutter</text>
 
-      <rect x="140" y="0" width="72" height="24" rx="5" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="176" y="16" text-anchor="middle" fill="#c2e3dc">OpenCV</text>
+      <rect x="130" y="0" width="74" height="24" rx="5" fill="#d692a9" fill-opacity="0.11" stroke="#d692a9" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="167" y="16" text-anchor="middle" fill="#e6c4d0">Express.js</text>
 
-      <rect x="220" y="0" width="84" height="24" rx="5" fill="#d9b882" fill-opacity="0.11" stroke="#d9b882" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="262" y="16" text-anchor="middle" fill="#e8d8be">Leaflet.js</text>
+      <rect x="210" y="0" width="66" height="24" rx="5" fill="#b4a0e5" fill-opacity="0.11" stroke="#b4a0e5" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="243" y="16" text-anchor="middle" fill="#d6d3e6">Tailwind</text>
 
-      <rect x="312" y="0" width="72" height="24" rx="5" fill="#d692a9" fill-opacity="0.11" stroke="#d692a9" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="348" y="16" text-anchor="middle" fill="#e6c4d0">LLM APIs</text>
+      <rect x="282" y="0" width="66" height="24" rx="5" fill="#d9b882" fill-opacity="0.11" stroke="#d9b882" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="315" y="16" text-anchor="middle" fill="#e8d8be">Electron</text>
+
+      <rect x="354" y="0" width="44" height="24" rx="5" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="376" y="16" text-anchor="middle" fill="#c2e3dc">Vite</text>
     </g>
   </g>
 
-  <!-- Row 2 Left: DATA & TOOLING -->
+  <!-- Row 2 Left: BACKEND, DATA & TOOLS -->
   <g transform="translate(24, 152)">
     <rect x="0" y="0" width="416" height="70" rx="10" fill="#181726" stroke="#33304a" stroke-width="1"/>
-    <text x="16" y="23" class="m" font-size="11.5" font-weight="700" fill="#d692a9">&gt;_ DATA &amp; TOOLING</text>
+    <text x="16" y="23" class="m" font-size="11.5" font-weight="700" fill="#d692a9">&gt;_ BACKEND, DATA &amp; TOOLS</text>
     <text x="400" y="23" text-anchor="end" class="m" font-size="10" fill="#635f7d">0x03</text>
 
-    <g transform="translate(16, 35)" class="m" font-size="11">
-      <rect x="0" y="0" width="66" height="24" rx="5" fill="#89a7d6" fill-opacity="0.11" stroke="#89a7d6" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="33" y="16" text-anchor="middle" fill="#c8d7ee">MySQL</text>
+    <g transform="translate(16, 35)" class="m" font-size="10.5">
+      <rect x="0" y="0" width="58" height="24" rx="5" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="29" y="16" text-anchor="middle" fill="#c2e3dc">Node.js</text>
 
-      <rect x="74" y="0" width="84" height="24" rx="5" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="116" y="16" text-anchor="middle" fill="#c2e3dc">Supabase</text>
+      <rect x="64" y="0" width="64" height="24" rx="5" fill="#d9b882" fill-opacity="0.11" stroke="#d9b882" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="96" y="16" text-anchor="middle" fill="#e8d8be">Firebase</text>
 
-      <rect x="166" y="0" width="52" height="24" rx="5" fill="#d692a9" fill-opacity="0.11" stroke="#d692a9" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="192" y="16" text-anchor="middle" fill="#e6c4d0">Git</text>
+      <rect x="134" y="0" width="52" height="24" rx="5" fill="#89a7d6" fill-opacity="0.11" stroke="#89a7d6" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="160" y="16" text-anchor="middle" fill="#c8d7ee">MySQL</text>
 
-      <rect x="226" y="0" width="68" height="24" rx="5" fill="#b4a0e5" fill-opacity="0.11" stroke="#b4a0e5" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="260" y="16" text-anchor="middle" fill="#d6d3e6">GitHub</text>
+      <rect x="192" y="0" width="80" height="24" rx="5" fill="#b4a0e5" fill-opacity="0.11" stroke="#b4a0e5" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="232" y="16" text-anchor="middle" fill="#d6d3e6">PostgreSQL</text>
 
-      <rect x="302" y="0" width="82" height="24" rx="5" fill="#d9b882" fill-opacity="0.11" stroke="#d9b882" stroke-opacity="0.45" stroke-width="0.8"/>
-      <text x="343" y="16" text-anchor="middle" fill="#e8d8be">VS Code</text>
+      <rect x="278" y="0" width="58" height="24" rx="5" fill="#7ec4b6" fill-opacity="0.11" stroke="#7ec4b6" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="307" y="16" text-anchor="middle" fill="#c2e3dc">FastAPI</text>
+
+      <rect x="342" y="0" width="48" height="24" rx="5" fill="#d692a9" fill-opacity="0.11" stroke="#d692a9" stroke-opacity="0.45" stroke-width="0.8"/>
+      <text x="366" y="16" text-anchor="middle" fill="#e6c4d0">Git</text>
     </g>
   </g>
 
-  <!-- Row 2 Right: LIVE SKILL LOADER -->
+  <!-- Row 2 Right: CURRENTLY LEARNING -->
   <g transform="translate(460, 152)">
     <rect x="0" y="0" width="416" height="70" rx="10" fill="#181726" stroke="#33304a" stroke-width="1"/>
-    <text x="16" y="23" class="m" font-size="11.5" font-weight="700" fill="#d9b882">&gt;_ CURRENT_FOCUS</text>
+    <text x="16" y="23" class="m" font-size="11.5" font-weight="700" fill="#d9b882">&gt;_ CURRENTLY_LEARNING</text>
     <text x="400" y="23" text-anchor="end" class="m" font-size="10" fill="#7ec4b6">ACTIVE</text>
 
-    <text x="16" y="42" class="m" font-size="10.5" fill="#c5c2d6">FULL-STACK WEB</text>
-    <rect x="128" y="34" width="270" height="7.5" rx="3.75" fill="#252338"/>
-    <rect x="128" y="34" width="212" height="7.5" rx="3.75" fill="url(#barMint)">
-      <animate attributeName="width" values="185;232;185" dur="4.0s" repeatCount="indefinite"/>
+    <text x="16" y="42" class="m" font-size="10.5" fill="#c5c2d6">OPENCV &amp; VISION</text>
+    <rect x="132" y="34" width="266" height="7.5" rx="3.75" fill="#252338"/>
+    <rect x="132" y="34" width="180" height="7.5" rx="3.75" fill="url(#barMint)">
+      <animate attributeName="width" values="155;210;155" dur="4.0s" repeatCount="indefinite"/>
     </rect>
 
-    <text x="16" y="60" class="m" font-size="10.5" fill="#c5c2d6">DSA / DBMS / OOP</text>
-    <rect x="128" y="52" width="270" height="7.5" rx="3.75" fill="#252338"/>
-    <rect x="128" y="52" width="196" height="7.5" rx="3.75" fill="url(#barLav)">
-      <animate attributeName="width" values="170;218;170" dur="4.6s" repeatCount="indefinite"/>
+    <text x="16" y="60" class="m" font-size="10.5" fill="#c5c2d6">FULL-STACK &amp; DSA</text>
+    <rect x="132" y="52" width="266" height="7.5" rx="3.75" fill="#252338"/>
+    <rect x="132" y="52" width="215" height="7.5" rx="3.75" fill="url(#barLav)">
+      <animate attributeName="width" values="195;238;195" dur="4.6s" repeatCount="indefinite"/>
     </rect>
   </g>
 </svg>

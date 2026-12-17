@@ -43,81 +43,84 @@
     <animate attributeName="x" values="20;680;20" dur="6.2s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- CARD 1: ACM Member Portal -->
+  <!-- CARD 1: Vendor Management System -->
   <g transform="translate(22, 56)">
     <rect x="0" y="0" width="272" height="198" rx="10" fill="url(#cardGrad1)" stroke="#33304a" stroke-width="1.1"/>
     <path d="M 0 14 L 0 0 L 14 0" fill="none" stroke="#7ec4b6" stroke-width="2"/>
     <path d="M 258 198 L 272 198 L 272 184" fill="none" stroke="#7ec4b6" stroke-width="2"/>
 
     <circle cx="20" cy="22" r="3.5" fill="#7ec4b6" class="p1"/>
-    <text x="32" y="26" class="m" font-size="10.5" fill="#9cd3c8" letter-spacing="1.2">MOD_01 // DEPLOYED</text>
+    <text x="32" y="26" class="m" font-size="10.5" fill="#9cd3c8" letter-spacing="1.2">MOD_01 // ACTIVE</text>
 
-    <text x="16" y="56" class="m" font-size="15.5" font-weight="700" fill="#eceaf6">ACM Member Portal</text>
+    <text x="16" y="56" class="m" font-size="15" font-weight="700" fill="#eceaf6">Vendor Management</text>
     <line x1="16" y1="68" x2="256" y2="68" stroke="#2c2942" stroke-width="1"/>
 
-    <text x="16" y="92" class="m" font-size="11.5" fill="#b8b4cc">Member portal for the ACM club</text>
-    <text x="16" y="110" class="m" font-size="11.5" fill="#b8b4cc">with a stamp-based tier system,</text>
-    <text x="16" y="128" class="m" font-size="11.5" fill="#b8b4cc">glassmorphic dark UI &amp; smooth</text>
-    <text x="16" y="146" class="m" font-size="11.5" fill="#b8b4cc">scroll animations.</text>
+    <text x="16" y="92" class="m" font-size="11.2" fill="#b8b4cc">Desktop catalogue platform with</text>
+    <text x="16" y="110" class="m" font-size="11.2" fill="#b8b4cc">a Python/FastAPI PDF pipeline</text>
+    <text x="16" y="128" class="m" font-size="11.2" fill="#b8b4cc">(RapidOCR, OpenCV, Pillow) to</text>
+    <text x="16" y="146" class="m" font-size="11.2" fill="#b8b4cc">auto-generate PPT decks.</text>
 
-    <rect x="16" y="164" width="58" height="20" rx="4" fill="#7ec4b6" fill-opacity="0.12" stroke="#7ec4b6" stroke-opacity="0.5" stroke-width="0.8"/>
-    <text x="45" y="178" text-anchor="middle" class="m" font-size="10" fill="#a8d8ce">React</text>
+    <rect x="16" y="164" width="72" height="20" rx="4" fill="#7ec4b6" fill-opacity="0.12" stroke="#7ec4b6" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="52" y="178" text-anchor="middle" class="m" font-size="10" fill="#a8d8ce">Electron</text>
 
-    <rect x="82" y="164" width="52" height="20" rx="4" fill="#b4a0e5" fill-opacity="0.12" stroke="#b4a0e5" stroke-opacity="0.5" stroke-width="0.8"/>
-    <text x="108" y="178" text-anchor="middle" class="m" font-size="10" fill="#cfc1f0">Vite</text>
+    <rect x="96" y="164" width="70" height="20" rx="4" fill="#b4a0e5" fill-opacity="0.12" stroke="#b4a0e5" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="131" y="178" text-anchor="middle" class="m" font-size="10" fill="#cfc1f0">FastAPI</text>
 
-    <rect x="142" y="164" width="90" height="20" rx="4" fill="#d692a9" fill-opacity="0.12" stroke="#d692a9" stroke-opacity="0.5" stroke-width="0.8"/>
-    <text x="187" y="178" text-anchor="middle" class="m" font-size="10" fill="#e6b6c6">Glassmorphism</text>
+    <rect x="174" y="164" width="66" height="20" rx="4" fill="#d692a9" fill-opacity="0.12" stroke="#d692a9" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="207" y="178" text-anchor="middle" class="m" font-size="10" fill="#e6b6c6">OpenCV</text>
   </g>
 
-  <!-- CARD 2: SIGBED Chapter Site -->
+  <!-- CARD 2: TARA -->
   <g transform="translate(314, 56)">
     <rect x="0" y="0" width="272" height="198" rx="10" fill="url(#cardGrad1)" stroke="#33304a" stroke-width="1.1"/>
     <path d="M 0 14 L 0 0 L 14 0" fill="none" stroke="#b4a0e5" stroke-width="2"/>
     <path d="M 258 198 L 272 198 L 272 184" fill="none" stroke="#b4a0e5" stroke-width="2"/>
 
     <circle cx="20" cy="22" r="3.5" fill="#b4a0e5" class="p2"/>
-    <text x="32" y="26" class="m" font-size="10.5" fill="#c7b8eb" letter-spacing="1.2">MOD_02 // LIVE_WEB</text>
+    <text x="32" y="26" class="m" font-size="10.5" fill="#c7b8eb" letter-spacing="1.2">MOD_02 // ACM FINALIST</text>
 
-    <text x="16" y="56" class="m" font-size="15.5" font-weight="700" fill="#eceaf6">SIGBED Chapter Site</text>
+    <text x="16" y="56" class="m" font-size="15.5" font-weight="700" fill="#eceaf6">TARA — Citizen Safety</text>
     <line x1="16" y1="68" x2="256" y2="68" stroke="#2c2942" stroke-width="1"/>
 
-    <text x="16" y="92" class="m" font-size="11.5" fill="#b8b4cc">Official web experience for the</text>
-    <text x="16" y="110" class="m" font-size="11.5" fill="#b8b4cc">ACM SIGBED chapter engineered</text>
-    <text x="16" y="128" class="m" font-size="11.5" fill="#b8b4cc">with a bold, technical &amp; motion-</text>
-    <text x="16" y="146" class="m" font-size="11.5" fill="#b8b4cc">heavy interactive interface.</text>
+    <text x="16" y="92" class="m" font-size="11.2" fill="#b8b4cc">Safe route &amp; GPS hazard app</text>
+    <text x="16" y="110" class="m" font-size="11.2" fill="#b8b4cc">with interactive Leaflet/OSM</text>
+    <text x="16" y="128" class="m" font-size="11.2" fill="#b8b4cc">maps, photo reports &amp; a live</text>
+    <text x="16" y="146" class="m" font-size="11.2" fill="#b8b4cc">authority risk dashboard.</text>
 
-    <rect x="16" y="164" width="76" height="20" rx="4" fill="#b4a0e5" fill-opacity="0.12" stroke="#b4a0e5" stroke-opacity="0.5" stroke-width="0.8"/>
-    <text x="54" y="178" text-anchor="middle" class="m" font-size="10" fill="#cfc1f0">Motion UI</text>
+    <rect x="16" y="164" width="66" height="20" rx="4" fill="#89a7d6" fill-opacity="0.12" stroke="#89a7d6" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="49" y="178" text-anchor="middle" class="m" font-size="10" fill="#b4c8e8">Flutter</text>
 
-    <rect x="100" y="164" width="84" height="20" rx="4" fill="#89a7d6" fill-opacity="0.12" stroke="#89a7d6" stroke-opacity="0.5" stroke-width="0.8"/>
-    <text x="142" y="178" text-anchor="middle" class="m" font-size="10" fill="#b4c8e8">Web Platform</text>
+    <rect x="90" y="164" width="64" height="20" rx="4" fill="#b4a0e5" fill-opacity="0.12" stroke="#b4a0e5" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="122" y="178" text-anchor="middle" class="m" font-size="10" fill="#cfc1f0">React</text>
+
+    <rect x="162" y="164" width="76" height="20" rx="4" fill="#d9b882" fill-opacity="0.12" stroke="#d9b882" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="200" y="178" text-anchor="middle" class="m" font-size="10" fill="#e8d1aa">Firebase</text>
   </g>
 
-  <!-- CARD 3: SIH 2026: eRTMAC-NWIS -->
+  <!-- CARD 3: VaultPay -->
   <g transform="translate(606, 56)">
     <rect x="0" y="0" width="272" height="198" rx="10" fill="url(#cardGrad1)" stroke="#33304a" stroke-width="1.1"/>
     <path d="M 0 14 L 0 0 L 14 0" fill="none" stroke="#d692a9" stroke-width="2"/>
     <path d="M 258 198 L 272 198 L 272 184" fill="none" stroke="#d692a9" stroke-width="2"/>
 
     <circle cx="20" cy="22" r="3.5" fill="#d692a9" class="p3"/>
-    <text x="32" y="26" class="m" font-size="10.5" fill="#e2acc0" letter-spacing="1.2">MOD_03 // HACKATHON</text>
+    <text x="32" y="26" class="m" font-size="10.5" fill="#e2acc0" letter-spacing="1.2">MOD_03 // FINTECH</text>
 
-    <text x="16" y="56" class="m" font-size="15.5" font-weight="700" fill="#eceaf6">SIH 2026: eRTMAC-NWIS</text>
+    <text x="16" y="56" class="m" font-size="15.5" font-weight="700" fill="#eceaf6">VaultPay Banking</text>
     <line x1="16" y1="68" x2="256" y2="68" stroke="#2c2942" stroke-width="1"/>
 
-    <text x="16" y="92" class="m" font-size="11.5" fill="#b8b4cc">Smart India Hackathon entry:</text>
-    <text x="16" y="110" class="m" font-size="11.5" fill="#b8b4cc">AI-powered offset well</text>
-    <text x="16" y="128" class="m" font-size="11.5" fill="#b8b4cc">intelligence with geospatial</text>
-    <text x="16" y="146" class="m" font-size="11.5" fill="#b8b4cc">mapping &amp; live LLM insights.</text>
+    <text x="16" y="92" class="m" font-size="11.2" fill="#b8b4cc">Digital banking &amp; QR wallet</text>
+    <text x="16" y="110" class="m" font-size="11.2" fill="#b8b4cc">with JWT, bcrypt &amp; PIN auth,</text>
+    <text x="16" y="128" class="m" font-size="11.2" fill="#b8b4cc">ACID COMMIT/ROLLBACK ledgers</text>
+    <text x="16" y="146" class="m" font-size="11.2" fill="#b8b4cc">&amp; idempotent transfers.</text>
 
-    <rect x="16" y="164" width="76" height="20" rx="4" fill="#7ec4b6" fill-opacity="0.12" stroke="#7ec4b6" stroke-opacity="0.5" stroke-width="0.8"/>
-    <text x="54" y="178" text-anchor="middle" class="m" font-size="10" fill="#a8d8ce">Supabase</text>
+    <rect x="16" y="164" width="66" height="20" rx="4" fill="#7ec4b6" fill-opacity="0.12" stroke="#7ec4b6" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="49" y="178" text-anchor="middle" class="m" font-size="10" fill="#a8d8ce">Node.js</text>
 
-    <rect x="100" y="164" width="76" height="20" rx="4" fill="#d9b882" fill-opacity="0.12" stroke="#d9b882" stroke-opacity="0.5" stroke-width="0.8"/>
-    <text x="138" y="178" text-anchor="middle" class="m" font-size="10" fill="#e8d1aa">Leaflet.js</text>
+    <rect x="90" y="164" width="70" height="20" rx="4" fill="#d692a9" fill-opacity="0.12" stroke="#d692a9" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="125" y="178" text-anchor="middle" class="m" font-size="10" fill="#e6b6c6">Express</text>
 
-    <rect x="184" y="164" width="68" height="20" rx="4" fill="#d692a9" fill-opacity="0.12" stroke="#d692a9" stroke-opacity="0.5" stroke-width="0.8"/>
-    <text x="218" y="178" text-anchor="middle" class="m" font-size="10" fill="#e6b6c6">LLM API</text>
+    <rect x="168" y="164" width="62" height="20" rx="4" fill="#89a7d6" fill-opacity="0.12" stroke="#89a7d6" stroke-opacity="0.5" stroke-width="0.8"/>
+    <text x="199" y="178" text-anchor="middle" class="m" font-size="10" fill="#b4c8e8">MySQL</text>
   </g>
 </svg>
