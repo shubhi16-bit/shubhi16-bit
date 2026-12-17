@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/projects-console.svg?v=6" alt="Projects" width="100%" />
+  <img src="./assets/projects-grid.svg" alt="Projects" width="100%" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/more-builds.svg?v=3" alt="Top Repositories" width="100%" />
+  <img src="./assets/top-repos.svg" alt="Top Repositories" width="100%" />
 </p>
 
 <p align="center">
