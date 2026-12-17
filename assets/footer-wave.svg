@@ -1,43 +1,43 @@
 <svg width="900" height="90" viewBox="0 0 900 90" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#060912"/>
-      <stop offset="50%" stop-color="#110b22"/>
-      <stop offset="100%" stop-color="#060912"/>
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="50%" stop-color="#0f141e"/>
+      <stop offset="100%" stop-color="#090b10"/>
     </linearGradient>
     <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f5d4"/>
-      <stop offset="50%" stop-color="#9b5de5"/>
-      <stop offset="100%" stop-color="#f15bb5"/>
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#334155"/>
     </linearGradient>
     <style>
       .m { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes blinkF { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      .cur { animation: blinkF 0.9s infinite; }
+      @keyframes blinkF { 0%, 49% { opacity: 0.9; } 50%, 100% { opacity: 0; } }
+      .cur { animation: blinkF 0.95s infinite; }
     </style>
   </defs>
 
-  <rect x="2" y="2" width="896" height="86" rx="12" fill="url(#fbg)" stroke="url(#waveGrad)" stroke-width="1.4"/>
+  <rect x="2" y="2" width="896" height="86" rx="12" fill="url(#fbg)" stroke="#232d3f" stroke-width="1.4"/>
 
-  <!-- Animated Oscilloscope Wave -->
-  <path fill="none" stroke="url(#waveGrad)" stroke-width="2" opacity="0.85">
-    <animate attributeName="d" dur="3.4s" repeatCount="indefinite"
-      values="M 24 45 Q 90 16, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45;
-              M 24 45 Q 90 74, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45;
-              M 24 45 Q 90 16, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45"/>
+  <!-- Subtle Oscilloscope Wave -->
+  <path fill="none" stroke="url(#waveGrad)" stroke-width="1.6" opacity="0.65">
+    <animate attributeName="d" dur="4.2s" repeatCount="indefinite"
+      values="M 24 45 Q 90 22, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45;
+              M 24 45 Q 90 68, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45;
+              M 24 45 Q 90 22, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45"/>
   </path>
 
-  <path fill="none" stroke="#00f5d4" stroke-width="1" opacity="0.35">
-    <animate attributeName="d" dur="2.6s" repeatCount="indefinite"
-      values="M 24 45 Q 90 70, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45;
-              M 24 45 Q 90 20, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45;
-              M 24 45 Q 90 70, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45"/>
+  <path fill="none" stroke="#475569" stroke-width="1" opacity="0.4">
+    <animate attributeName="d" dur="3.2s" repeatCount="indefinite"
+      values="M 24 45 Q 90 64, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45;
+              M 24 45 Q 90 26, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45;
+              M 24 45 Q 90 64, 156 45 T 288 45 T 420 45 T 552 45 T 684 45 T 876 45"/>
   </path>
 
   <!-- Center Pill -->
-  <rect x="260" y="26" width="380" height="38" rx="8" fill="#070a14" stroke="url(#waveGrad)" stroke-width="1.2"/>
-  <text x="444" y="50" text-anchor="middle" class="m" font-size="12.5" fill="#e2e8f0">
+  <rect x="260" y="26" width="380" height="38" rx="8" fill="#0b0f18" stroke="#2d3b52" stroke-width="1.1"/>
+  <text x="444" y="50" text-anchor="middle" class="m" font-size="12" fill="#cbd5e1">
     EOF // SHUBHI16-BIT :: STAY CURIOUS
   </text>
-  <rect x="614" y="38" width="8" height="14" fill="#00f5d4" class="cur"/>
+  <rect x="612" y="38" width="7.5" height="14" fill="#5eead4" class="cur"/>
 </svg>

@@ -32,7 +32,7 @@
 
 <br />
 
-<h3 align="center"><code>&gt;_ ./run_snake.sh --grid=contributions --neon</code></h3>
+<h3 align="center"><code>&gt;_ ./run_snake.sh --grid=contributions</code></h3>
 
 <p align="center">
   <picture>
